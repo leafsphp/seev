@@ -92,7 +92,7 @@ Seev's lookup route takes no key, which means anyone can read any session by its
 
 ## Webhooks
 
-Create an endpoint under **Seev API → Webhooks** that points at `/billing/webhook`, and put its signing secret in `SEEV_WEBHOOK_SECRET`. Sandbox and production endpoints each have their own secret. To accept both in one app, pass a list:
+Open **Seev API** in your dashboard, go to **Webhooks**, and create an endpoint that points at `/billing/webhook`, and put its signing secret in `SEEV_WEBHOOK_SECRET`. Sandbox and production endpoints each have their own secret. To accept both in one app, pass a list:
 
 ```php
 'secrets.webhook' => [_env('SEEV_WEBHOOK_SECRET'), _env('SEEV_SANDBOX_WEBHOOK_SECRET')],
