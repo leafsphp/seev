@@ -1,0 +1,63 @@
+{
+    "name": "leafs/seev",
+    "description": "Seev integration for Leaf Billing",
+    "keywords": [
+        "billing",
+        "seev",
+        "seevplus",
+        "mobile money",
+        "payments",
+        "leaf",
+        "php"
+    ],
+    "homepage": "https://github.com/leafsphp/seev",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Michael Darko",
+            "email": "mickdd22@gmail.com",
+            "homepage": "https://mychi.netlify.app",
+            "role": "Developer"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Leaf\\Billing\\": "src"
+        },
+        "files": [
+            "src/functions.php"
+        ]
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require": {
+        "php": "^8.2",
+        "guzzlehttp/guzzle": "^7.0",
+        "leafs/billing": "^5.0"
+    },
+    "require-dev": {
+        "leafs/alchemy": "^5.0",
+        "pestphp/pest": "*",
+        "friendsofphp/php-cs-fixer": "^3.95"
+    },
+    "scripts": {
+        "alchemy": "@php vendor/bin/alchemy all",
+        "test": "@php vendor/bin/alchemy test",
+        "lint": "@php vendor/bin/alchemy lint",
+        "fmt": "@php vendor/bin/alchemy fmt",
+        "analyse": "@php vendor/bin/alchemy analyse",
+        "refactor": "@php vendor/bin/alchemy refactor",
+        "ci": "@php vendor/bin/alchemy ci"
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-v5.x": "5.0.x-dev"
+        }
+    }
+}
