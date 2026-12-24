@@ -86,7 +86,7 @@ if ($payment->paid(10000)) {
 
 ### Why the organization id matters
 
-Seev's lookup route takes no key, which means anyone can read any session by its reference. Without a check, a stranger could pay their own Seev business and show your callback that reference.
+Seev's lookup route takes no key, so a reference on its own does not prove that a payment was made to you.
 
 `billing()->session()` and `billing()->callback()` only return a session when Seev's own record says your business created it, in the same environment as your key. Set `SEEV_ORGANIZATION_ID` so the check works from the first request. If you leave it out, the driver learns it from the first payment this app creates and keeps it in `storage/billing/seev.json`.
 

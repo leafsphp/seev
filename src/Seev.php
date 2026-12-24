@@ -299,7 +299,7 @@ class Seev implements BillingProvider
     /**
      * @inheritDoc
      *
-     * Seev's lookup route takes no key, so anyone can read any session.
+     * Seev's lookup route takes no key, so a reference alone proves nothing.
      * A session is only returned here when Seev's own record says it was
      * made by your business, in the same environment as your key.
      */
